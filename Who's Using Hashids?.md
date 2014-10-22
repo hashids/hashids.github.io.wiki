@@ -1,4 +1,4 @@
-Is your project or product using Hashids? Let us know, add it here:
+Is your project or product using Hashids? Let us know, append it here:
 
 - http://hashids.org/
 - https://barreleye.com/
