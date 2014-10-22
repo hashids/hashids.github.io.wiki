@@ -1,2 +1,10 @@
-If you're using one of the versions of Hashids, please add it here:
+Is your project or product using Hashids? Let us know, add it here:
 
+- http://hashids.org/
+- http://pathbrite.com/
+- http://www.bemyeyes.org/
+- http://hiresync.io/
+- http://laravel.fr/
+- http://htmlmuncher.com/
+- http://laravel.io/bin
+- http://digestif.me/
