@@ -10,3 +10,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - http://laravel.io/bin
 - http://digestif.me/
 - http://jiecao.fm/
+- http://codepen.io
