@@ -1,7 +1,7 @@
 Is your project or product using Hashids? Let us know, append it here:
 
 - http://hashids.org/
-- https://barreleye.com/
+- http://barreleye.com/
 - http://pathbrite.com/
 - http://www.bemyeyes.org/
 - http://hiresync.io/
