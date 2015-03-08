@@ -7,12 +7,13 @@ Is your project or product using Hashids? Let us know, append it here:
 - http://hiresync.io/
 - http://laravel.fr/
 - http://htmlmuncher.com/
-- http://laravel.io/bin
+- http://laravel.io/bin/
 - http://digestif.me/
 - http://jiecao.fm/
-- http://codepen.io
+- http://codepen.io/
 - http://timesincelaunch.com/
 - http://l10ns.org/
 - http://backbeam.io/
 - http://foodshootr.com/
 - https://www.maldive.com/
+- http://www.getnoodl.es/
