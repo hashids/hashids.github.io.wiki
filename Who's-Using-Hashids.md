@@ -17,3 +17,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - http://foodshootr.com/
 - https://www.maldive.com/
 - http://www.getnoodl.es/
+- http://realfavicongenerator.net/
