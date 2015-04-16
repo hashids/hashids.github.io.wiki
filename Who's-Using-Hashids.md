@@ -21,3 +21,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - http://www.gakuza.com/
 - https://zenstorelocator.com/
 - http://bootsnipp.com
+- https://www.gousto.co.uk/
