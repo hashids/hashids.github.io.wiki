@@ -25,3 +25,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - https://www.barn2door.com/
 - http://www.ruoshui.me/
 - http://www.chicmi.com/
+- http://heroesofthestormranking.com/
