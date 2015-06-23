@@ -27,4 +27,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - http://www.chicmi.com/
 - http://heroesofthestormranking.com/
 - [Sublime Text Plugin](https://github.com/zergin/sublime-hashids)
-- http://vervid.com
+- [Vervid - The Youtube of Vertical Videos](http://vervid.com)
