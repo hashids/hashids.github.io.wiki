@@ -31,3 +31,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Aplo - Health insurance made simple](https://aploquote.com)
 - https://github.com/phpb-com/short-duid
 - http://rolccapp.com/
+- [myJoomla.com](https://manage.myJoomla.com)
