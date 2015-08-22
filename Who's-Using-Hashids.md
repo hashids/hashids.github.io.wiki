@@ -35,3 +35,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [SwapShield.co - A safer place to trade](https://www.swapshield.co)
 - https://likeyoyo.com
 - [ViewTrakr](http://www.viewtrakr.com)
+- [Laravel Public ID](https://github.com/malahierba-lab/public-id)
