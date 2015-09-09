@@ -32,7 +32,7 @@ Is your project or product using Hashids? Let us know, append it here:
 - https://github.com/phpb-com/short-duid
 - http://rolccapp.com/
 - [myJoomla.com](https://manage.myJoomla.com)
-- [SwapShield.co - A safer place to trade](https://www.swapshield.co)
+- [SwapShield.co - A safer place to trade](http://www.swapshield.co)
 - https://likeyoyo.com
 - [ViewTrakr](http://www.viewtrakr.com)
 - [Laravel Public ID](https://github.com/malahierba-lab/public-id)
