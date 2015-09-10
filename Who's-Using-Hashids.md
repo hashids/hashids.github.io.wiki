@@ -37,3 +37,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - https://likeyoyo.com
 - [ViewTrakr](http://www.viewtrakr.com)
 - [Laravel Public ID](https://github.com/malahierba-lab/public-id)
+- [Shrty](https://github.com/thanethomson/shrty)
