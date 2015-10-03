@@ -38,3 +38,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [ViewTrakr](http://www.viewtrakr.com)
 - [Laravel Public ID](https://github.com/malahierba-lab/public-id)
 - [Shrty](https://github.com/thanethomson/shrty)
+- [Guess My Number](http://ghitab.github.io/guess-my-number)
