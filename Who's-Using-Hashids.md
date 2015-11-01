@@ -40,3 +40,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Shrty](https://github.com/thanethomson/shrty)
 - [Guess My Number](http://ghitab.github.io/guess-my-number)
 - [Gakuza](http://www.gakuza.com)
+- [EXP.life](http://www.exp.life)
