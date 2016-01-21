@@ -43,3 +43,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [EXP.life](http://www.exp.life)
 - [pc-kombo.de](http://www.pc-kombo.de)
 - [CakePHP 3 Sandbox App](http://sandbox3.dereuromark.de/sandbox/hashids/pagination)
+- [Greads - Social publishing](http://greads.net)
