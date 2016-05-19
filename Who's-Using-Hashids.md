@@ -46,3 +46,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Greads.net - Social publishing](http://greads.net)
 - [Follow Up Pal - The Easy way to automate your sales process](http://www.followuppal.com/)
 - [HashidsUri](https://github.com/danieldraper/hashids_uri) - Ruby on Rails Gem for generating Hashids in your URL
+- [Zoodfood](https://www.zoodfood.com) - the leading online food ordering company in Iran
