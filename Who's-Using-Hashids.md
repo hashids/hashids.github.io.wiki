@@ -20,7 +20,7 @@ Is your project or product using Hashids? Let us know, append it here:
 - http://www.getnoodl.es/
 - http://realfavicongenerator.net/
 - http://www.gakuza.com/
-- https://zenstorelocator.com/
+- https://zenlocator.com/
 - http://bootsnipp.com
 - https://www.gousto.co.uk/
 - https://www.barn2door.com/
