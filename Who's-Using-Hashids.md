@@ -49,3 +49,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [HashidsUri](https://github.com/danieldraper/hashids_uri) - Ruby on Rails Gem for generating Hashids in your URL
 - [Zoodfood](https://www.zoodfood.com) - the leading online food ordering company in Iran
 - https://www.awesomestorelocator.com/
+- [tlgur](https://tlgur.com)
