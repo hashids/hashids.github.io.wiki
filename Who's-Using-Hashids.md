@@ -50,3 +50,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Zoodfood](https://www.zoodfood.com) - the leading online food ordering company in Iran
 - https://www.awesomestorelocator.com/
 - [tlgur](https://tlgur.com)
+- https://liftmap.com
