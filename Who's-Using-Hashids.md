@@ -51,4 +51,3 @@ Is your project or product using Hashids? Let us know, append it here:
 - https://www.awesomestorelocator.com/
 - [tlgur](https://tlgur.com)
 - https://liftmap.com
-- [LinkLocker](https://linklocker.co)
