@@ -51,3 +51,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - https://www.awesomestorelocator.com/
 - [tlgur](https://tlgur.com)
 - https://liftmap.com
+- [OWASP Juice Shop](https://www.owasp.org/index.php/OWASP_Juice_Shop_Project)
