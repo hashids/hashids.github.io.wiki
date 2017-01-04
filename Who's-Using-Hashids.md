@@ -52,3 +52,5 @@ Is your project or product using Hashids? Let us know, append it here:
 - [tlgur](https://tlgur.com)
 - https://liftmap.com
 - [OWASP Juice Shop](https://www.owasp.org/index.php/OWASP_Juice_Shop_Project)
+- [Callidus Energy](http://www.callidusenergy.co.uk/) - Electric radiator sizing tool
+- [EstiMATEit](http://www.123itworks.co.uk/) - Construction industry estimation software
