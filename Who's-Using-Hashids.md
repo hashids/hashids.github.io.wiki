@@ -55,3 +55,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Callidus Energy](http://www.callidusenergy.co.uk/) - Electric radiator sizing tool
 - [EstiMATEit](http://www.123itworks.co.uk/) - Construction industry estimation software
 - [T-Shirt Cloud](https://tshirtcloud.com) - Custom T-Shirt Company with Online Design Studio
+- [MultiSMS](https://www.multisms.cl) - Cloud Communication Company
