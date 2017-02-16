@@ -58,3 +58,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [MultiSMS](https://www.multisms.cl) - Cloud Communication Company
 - [https://www.patronage.org/](https://www.patronage.org/) - Easy donation matching
 - [RedFlag](http://redflag.ga) - Easy, Shareable Webpage Content Warning Shield
+- [pagebloom](http://www.pagebloom.com) - Easy to use website creation and hosting platform
