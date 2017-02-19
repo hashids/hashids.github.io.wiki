@@ -59,3 +59,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [https://www.patronage.org/](https://www.patronage.org/) - Easy donation matching
 - [RedFlag](http://redflag.ga) - Easy, Shareable Webpage Content Warning Shield
 - [pagebloom](http://www.pagebloom.com) - Easy to use website creation and hosting platform
+- The [Lagan](https://www.laganphp.com/) [Hashid property](https://github.com/lutsen/property-hashid) - A different take on a CMS, with a focus on flexibility.
