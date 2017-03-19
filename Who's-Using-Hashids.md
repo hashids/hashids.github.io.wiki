@@ -61,3 +61,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [pagebloom](http://www.pagebloom.com) - Easy to use website creation and hosting platform
 - The [Lagan](https://www.laganphp.com/) [Hashid property](https://github.com/lutsen/property-hashid) - A different take on a CMS, with a focus on flexibility.
 - [bSTOKED] (https://bstoked.net) - An online marketplace for action sport experiences
+- [StubbornJava](https://www.stubbornjava.com/posts/obfuscating-and-shortening-sequential-ids-with-hashids)
