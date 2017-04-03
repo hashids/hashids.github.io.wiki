@@ -63,3 +63,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [bSTOKED](https://bstoked.net) - An online marketplace for action sport experiences
 - [StubbornJava](https://www.stubbornjava.com/posts/obfuscating-and-shortening-sequential-ids-with-hashids)
 - [Grenadine Event Planner](https://events.grenadine.co/) - An event management software
+- [Frutapp])(https://frutapp.co)
