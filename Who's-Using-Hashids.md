@@ -65,3 +65,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Grenadine Event Planner](https://events.grenadine.co/) - An event management software
 - [Frutapp](https://frutapp.co)
 - [Your Fight Site CMS](http://www.yourfightsite.com)
+- [LinkLocker](https://linklocker.co) - Privacy-focused online bookmarking service
