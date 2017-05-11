@@ -66,3 +66,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Frutapp](https://frutapp.co)
 - [Your Fight Site CMS](http://www.yourfightsite.com)
 - [LinkLocker](https://linklocker.co) - Privacy-focused online bookmarking service
+- [https://ι.xyz/](https://ι.xyz/) - Link shortener using an IDN
