@@ -69,3 +69,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [ι.xyz](https://ι.xyz/) - Link shortener using an IDN
 - [GooPics](https://goopics.net) - Image hosting service
 - [MiStay - Hotel Booking Online By Hour](http://www.mistay.in)
+- [NeedsMoreJPEG](http://needsmorejpeg.com) - Powerful JPEG compression service
