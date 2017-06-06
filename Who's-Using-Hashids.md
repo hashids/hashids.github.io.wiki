@@ -70,3 +70,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [GooPics](https://goopics.net) - Image hosting service
 - [MiStay - Hotel Booking Online By Hour](http://www.mistay.in)
 - [NeedsMoreJPEG](http://needsmorejpeg.com) - Powerful JPEG compression service
+- [CloudxLab](https://cloudxlab.com) - Practice Hadoop, Spark and other Big Data technologies.
