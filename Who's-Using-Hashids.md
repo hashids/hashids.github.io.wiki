@@ -73,3 +73,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [CloudxLab](https://cloudxlab.com) - Practice Hadoop, Spark and other Big Data technologies.
 - [Rx Visualizer](https://rxviz.com) - Animated playground for Rx Observables
 - [MiStay](https://www.mistay.in) - Slot based hotel booking
+- [Amazner](https://www.amazner.com) - A Talent Discovery Platform
