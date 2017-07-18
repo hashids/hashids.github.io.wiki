@@ -75,4 +75,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [MiStay](https://www.mistay.in) - Slot based hotel booking
 - [Amazner](https://www.amazner.com) - A Talent Discovery Platform
 - [Abbrev.io](http://abbrev.io) - URL Shortener
-- [Journey of Wrestling - A browser based wrestling simulation game](http://www.journeyofwrestling.com/)
+- [Journey of Wrestling](http://www.journeyofwrestling.com/) - A browser based wrestling simulation game
