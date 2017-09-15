@@ -76,3 +76,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Amazner](https://www.amazner.com) - A Talent Discovery Platform
 - [Abbrev.io](http://abbrev.io) - URL Shortener
 - [Journey of Wrestling](http://www.journeyofwrestling.com/) - A browser based wrestling simulation game
+- [selectle](http://selectle.nl) - Product and price comparison engine
