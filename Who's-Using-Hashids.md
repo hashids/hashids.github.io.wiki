@@ -79,3 +79,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [selectle](http://selectle.nl) - Product and price comparison engine
 - [Tweelii](http://www.tweelii.com/) - A new social networking engine.
 - [Laravel Hashid](https://github.com/ElfSundae/laravel-hashid) - A simple, elegant way to obfuscate your data.
+- [Tipe.io] (https://tipe.io/) - Next Generation API-first CMS. Create content with powerful editing tools and access it with a GraphQL or REST API.
