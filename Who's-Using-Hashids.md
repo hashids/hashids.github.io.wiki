@@ -27,6 +27,7 @@ Is your project or product using Hashids? Let us know, append it here:
 - http://www.ruoshui.me/
 - http://www.chicmi.com/
 - http://www.kachatka.com/
+- https://pardakhtvaset.com/ -- Online payment service
 - http://heroesofthestormranking.com/
 - [Sublime Text Plugin](https://github.com/zergin/sublime-hashids)
 - [Vervid - Small Screens, Tall Tales](http://vervid.com)
