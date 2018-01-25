@@ -82,5 +82,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Laravel Hashid](https://github.com/ElfSundae/laravel-hashid) - A simple, elegant way to obfuscate your data.
 - [Tipe.io](https://tipe.io/) - Next Generation API-first CMS. Create content with powerful editing tools and access it with a GraphQL or REST API.
 - [Laravel Hashed Route](https://github.com/markwalet/laravel-hashed-route) - A Laravel package that replaces the default route model binding for a safer version. (Hashids is the default codec. You can choose other ones)
-- [Goibibo](https://goibibo.com)
-
+- [Goibibo](https://goibibo.com) - India's #1 Travel website
