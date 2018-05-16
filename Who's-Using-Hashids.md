@@ -84,4 +84,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Laravel Hashed Route](https://github.com/markwalet/laravel-hashed-route) - A Laravel package that replaces the default route model binding for a safer version. (Hashids is the default codec. You can choose other ones)
 - [Goibibo](https://goibibo.com) - India's #1 Travel website
 - [Mazing](https://mazing.co) - The best way to ace that test
-- [Saathi Re - An information platform for social impact in India](http://www.saathire.com/)
+- [Saathi Re](http://www.saathire.com/) - An information platform for social impact in India
