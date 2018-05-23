@@ -85,3 +85,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Goibibo](https://goibibo.com) - India's #1 Travel website
 - [Mazing](https://mazing.co) - The best way to ace that test
 - [Saathi Re](http://www.saathire.com/) - An information platform for social impact in India
+- [expressive-hashids-middleware](https://github.com/icanhazstring/expressive-hashids-middleware) - A simply zend-expressive middleware
