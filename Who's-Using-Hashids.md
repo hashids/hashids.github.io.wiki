@@ -86,4 +86,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Mazing](https://mazing.co) - The best way to ace that test
 - [Saathi Re](http://www.saathire.com/) - An information platform for social impact in India
 - [expressive-hashids-middleware](https://github.com/icanhazstring/expressive-hashids-middleware) - A simply zend-expressive middleware
--[ICOPanel by Gelinger Media](https://icopanel.gelinger.at) - Software for organizing ICOs, Tokensales and Crowdsales 
+- [ICOPanel by Gelinger Media](https://icopanel.gelinger.at) - Software for organizing ICOs, Tokensales and Crowdsales 
