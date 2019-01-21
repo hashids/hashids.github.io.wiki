@@ -88,3 +88,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [expressive-hashids-middleware](https://github.com/icanhazstring/expressive-hashids-middleware) - A simply zend-expressive middleware
 - [ICOPanel by Gelinger Media](https://icopanel.gelinger.at) - Software for organizing ICOs, Tokensales and Crowdsales 
 - [Dauntless-Builder.com](https://www.dauntless-builder.com) - Create and share Dauntless builds with friends!
+- [OctoberCMS.com HashIds plugin](https://octobercms.com/plugin/vdlp-hashids) - HashIds plugin for OctoberCMS!
