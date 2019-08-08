@@ -91,3 +91,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [OctoberCMS.com Hashids plugin](https://octobercms.com/plugin/vdlp-hashids) - Hashids plugin for OctoberCMS!
 - [Mishwar](https://play.google.com/store/apps/details?id=net.avatarapps.letsgo.mishwar.passenger&hl=en_US) - Sudan's leading ride hailing app
 - [QuizBlocks](https://quizblocks.com) - Educational website for creating homework, quizzes, and tests
+- [Random Quiz](https://www.random-quiz.com) - Random fun quizzes
