@@ -1,5 +1,6 @@
 Is your project or product using Hashids? Let us know, append it here:
 
+- https://fixus.com.ng
 - http://hashids.org/
 - http://barreleye.com/
 - http://pathbrite.com/
