@@ -94,3 +94,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [QuizBlocks](https://quizblocks.com) - Educational website for creating homework, quizzes, and tests
 - [Random Quiz](https://www.random-quiz.com) - Random fun quizzes
 - [SCORE](https://cos.io/about/news/can-machines-determine-credibility-research-claims-center-open-science-joins-new-darpa-program-find-out/) - A project determining the replicability of research claims
+- [Mailtop](https://www.mailtop.com.br) - E-mail marketing, done right.
