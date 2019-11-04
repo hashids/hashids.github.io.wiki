@@ -95,3 +95,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Random Quiz](https://www.random-quiz.com) - Random fun quizzes
 - [SCORE](https://cos.io/about/news/can-machines-determine-credibility-research-claims-center-open-science-joins-new-darpa-program-find-out/) - A project determining the replicability of research claims
 - [Mailtop](https://www.mailtop.com.br) - E-mail marketing, done right.
+- [GetSongBPM](https://getsongbpm.com) - The largest database of Beats per minutes in the World (CC by 4.0).
