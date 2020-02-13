@@ -97,3 +97,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Mailtop](https://www.mailtop.com.br) - E-mail marketing, done right.
 - [GetSongBPM](https://getsongbpm.com) - The largest database of Beats per minutes in the World (CC by 4.0).
 - [ClassCube](https://classcube.com) - Online Java and Python autograder
+- [DID.app](https://did.app) - OIDC Identity Provider, verifying users by email or securely stored private key.
