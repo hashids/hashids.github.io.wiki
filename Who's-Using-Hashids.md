@@ -102,3 +102,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Little Futures](https://www.littlefutures.org/) - Online invitations for children's events, encouraging environmentally friendly gifting.
 - [Eyeshot](https://eyeshot.xyz) - Eyeshot is a visual discovery of the world around us. In a nutshell, the app helps you in TELEPORTING virtually, at any random place.
 - [Fanatical](https://www.fanatical.com) - Digital PC Game Retailer
+- [semgrep.live](https://semgrep.live) - Online editor for semgrep, like grep but for code.
