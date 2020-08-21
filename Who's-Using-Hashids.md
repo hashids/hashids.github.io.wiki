@@ -104,3 +104,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Fanatical](https://www.fanatical.com) - Digital PC Game Retailer
 - [semgrep.live](https://semgrep.live) - Online editor for semgrep, like grep but for code.
 - [Nodewood](https://nodewood.com/) - SaaS boilerplate/starter kit.
+- [3axis.co](https://3axis.co/) - Free Vectors for Laser Cutting.
