@@ -105,3 +105,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [semgrep.live](https://semgrep.live) - Online editor for semgrep, like grep but for code.
 - [Nodewood](https://nodewood.com/) - SaaS boilerplate/starter kit.
 - [3axis.co](https://3axis.co/) - Free Vectors for Laser Cutting.
+- [jajanken.net](https://www.jajanken.net/en/) - Weekly Shonen Jump (1968-2021) chapter data and charts!
