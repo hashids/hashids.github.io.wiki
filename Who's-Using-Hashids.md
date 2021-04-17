@@ -1,4 +1,5 @@
 Is your project or product using Hashids? Let us know, append it here:
+- https://artist.ninja/ - Reverse image searching, invoicing, and other tools for creatives
 - https://www.bponi.com/
 - https://fixus.com.ng
 - http://hashids.org/
