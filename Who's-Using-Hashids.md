@@ -110,3 +110,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Straight Pool Deluxe](http://straightpooldeluxe.com/) - iPad app for scoring Straight Pool games, uses Hashids to create unique URLs for Gamecasts
 - [Bolt](https://github.com/omerhijazi404/bolt) - URL Shortener using ASP.NET
 - [Freelancehunt](https://freelancehunt.com) - Leading freelance marketplace
+- https://beta.sniplink.net - A free non-sequential link shortener with expiring URLs
