@@ -111,3 +111,4 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Bolt](https://github.com/omerhijazi404/bolt) - URL Shortener using ASP.NET
 - [Freelancehunt](https://freelancehunt.com) - Leading freelance marketplace
 - https://beta.sniplink.net - A free non-sequential link shortener with expiring URLs
+- https://larabiz.fr — A French website dedicated to producing good content about PHP and Laravel
