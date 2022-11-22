@@ -113,3 +113,5 @@ Is your project or product using Hashids? Let us know, append it here:
 - https://beta.sniplink.net - A free non-sequential link shortener with expiring URLs
 - [Larabiz](https://larabiz.fr) — A French website dedicated to producing good content about PHP and Laravel
 - [Tentacle](https://usetentacle.app) — Subscribe to multiple blogs in one weekly newsletter.
+- [CRHash](https://github.com/tupolev/crhash) — Chrome extension to quickly hash / dehash IDs using Hashids.
+- [FFHash](https://github.com/tupolev/ffhash) — Firefox extension to quickly hash / dehash IDs using Hashids.
