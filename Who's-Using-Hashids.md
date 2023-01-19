@@ -115,3 +115,6 @@ Is your project or product using Hashids? Let us know, append it here:
 - [Tentacle](https://usetentacle.app) — Subscribe to multiple blogs in one weekly newsletter.
 - [CRHash](https://github.com/tupolev/crhash) — Chrome extension to quickly hash / dehash IDs using Hashids.
 - [FFHash](https://github.com/tupolev/ffhash) — Firefox extension to quickly hash / dehash IDs using Hashids.
+- [Trffcc](https://trffcc.com) — All your marketing metrics in one dashboard.
+
+
