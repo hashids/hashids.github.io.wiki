@@ -116,5 +116,7 @@ Is your project or product using Hashids? Let us know, append it here:
 - [CRHash](https://github.com/tupolev/crhash) — Chrome extension to quickly hash / dehash IDs using Hashids.
 - [FFHash](https://github.com/tupolev/ffhash) — Firefox extension to quickly hash / dehash IDs using Hashids.
 - [Trffcc](https://trffcc.com) — All your marketing metrics in one dashboard.
+- [ExpressGST](https://expressgst.com) - Leading GST Compliance and Analytics solution for India.
+- [ExpressTDS](https://expresstds.com) - Leading TDS Compliance and Analytics solution for India.
 
 
