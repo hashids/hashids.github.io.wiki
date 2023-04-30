@@ -31,6 +31,7 @@ Is your project or product using Hashids? Let us know, append it here:
 - http://www.kachatka.com/
 - https://pardakhtvaset.com/ -- Online payment service
 - http://heroesofthestormranking.com/
+- [Tipsy One Wine and Liquor Gift Printables](https://www.tipsy.one/) - Personalized labels for unique gifts.
 - [Sublime Text Plugin](https://github.com/zergin/sublime-hashids)
 - [Vervid - Small Screens, Tall Tales](http://vervid.com)
 - [Aplo - Health insurance made simple](https://aploquote.com)
